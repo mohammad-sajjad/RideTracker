@@ -1,0 +1,27 @@
+# Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+**/build/
+
+# Local machine configuration
+local.properties
+
+# API keys and other local secrets
+secrets.properties
+*.a.conf
+*.a.olf
+src/main/assets/mappls-conf.txt
+
+# Native build output
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
+
+# Signing credentials
+*.jks
+*.keystore
